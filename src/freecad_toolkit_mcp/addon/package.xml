@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>FreecadToolkitMCP</name>
+  <description>Bridge between a running FreeCAD and the freecad-toolkit-mcp server.</description>
+  <version>0.2.0</version>
+  <maintainer>Ioannis Sidiras</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/Ioannis400/freecad-toolkit-mcp</url>
+  <content>
+    <workbench>
+      <classname>None</classname>
+      <freecadmin>1.1.0</freecadmin>
+    </workbench>
+  </content>
+</package>
